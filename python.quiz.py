@@ -38,6 +38,13 @@ questions = [
                     "B. Internal Program",
                     "C. Internet Provider"],
         "answer": "A"
+        },
+    {
+        "question": "What does DNS stand for?",
+        "options": ["A. Domain Name System",
+                    "B. Digital Network Service",
+                    "C. Data Network Security"],
+        "answer": "A"
     }
 ]
 
