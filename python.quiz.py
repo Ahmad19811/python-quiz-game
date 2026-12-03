@@ -45,7 +45,16 @@ questions = [
                     "B. Digital Network Service",
                     "C. Data Network Security"],
         "answer": "A"
+    {
+        "question": "What does HTTP stand for?",
+        "options": [
+            "A. Hyper Text Transfer Protocol",
+            "B. High Transfer Text Program",
+            "C. Hyper Tool Transfer Process"
+        ],
+        "answer": "A"
     }
+
 ]
 
 score = 0
